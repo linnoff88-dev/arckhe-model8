@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Brakes for Agents](guia/assets/banner-en.jpg)](https://inematds.github.io/model8/guia/en/)
+[![Brakes for Agents](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-model8/guia/en/)
 
 ## What it is
 
@@ -10,11 +10,11 @@ For 14 days, Anthropic barred its own new model, Model 8, from helping to create
 
 ## Usage guide
 
-**https://inematds.github.io/model8/guia/en/**
+**https://linnoff88-dev.github.io/arckhe-model8/guia/en/**
 
 ## Ask your AI
 
-> Read the repository https://github.com/inematds/model8 (README and PLAYBOOK.md) and explain to me in plain language what the kit does and what it doesn't do. Don't install or change anything before I say yes. Once I say yes: download it into a folder of mine, run the tests and the examples, and then run the search only on the folder I point to. Don't delete anything.
+> Read the repository https://github.com/linnoff88-dev/arckhe-model8 (README and PLAYBOOK.md) and explain to me in plain language what the kit does and what it doesn't do. Don't install or change anything before I say yes. Once I say yes: download it into a folder of mine, run the tests and the examples, and then run the search only on the folder I point to. Don't delete anything.
 
 ## How much it costs
 
@@ -48,7 +48,7 @@ What Anthropic published about Model 8 and its own fleet of agents, and METR's i
 Python 3, standard library only. No network and no API key. Tested on Linux. On Windows, the command is usually `python` or `py` instead of `python3` (not tested).
 
 ```bash
-git clone https://github.com/inematds/model8
+git clone https://github.com/linnoff88-dev/arckhe-model8
 cd model8
 python3 -m unittest discover -s tests
 python3 kit/freio.py regra kit/exemplo/regras.csv kit/exemplo/pedidos.csv
@@ -86,4 +86,4 @@ The tests cover: the rule's three answers, approval that does not unlock `nunca`
 
 ## License
 
-MIT. Free at [inema.club](https://inema.club).
+MIT. Free at [arckhe](https://arckhe).

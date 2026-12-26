@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Freio para agentes](guia/assets/banner.jpg)](https://inematds.github.io/model8/guia/)
+[![Freio para agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-model8/guia/)
 
 ## O que é
 
@@ -10,11 +10,11 @@ Por 14 dias, a Anthropic proibiu o próprio modelo novo, o Model 8, de ajudar a 
 
 ## Guia de uso
 
-**https://inematds.github.io/model8/guia/**
+**https://linnoff88-dev.github.io/arckhe-model8/guia/**
 
 ## Peça para a sua IA
 
-> Leia o repositório https://github.com/inematds/model8 (README e PLAYBOOK.md) e me explique em linguagem simples o que o kit faz e o que não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe numa pasta minha, rode os testes e os exemplos, e depois faça a busca só na pasta que eu indicar. Não apague nada.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-model8 (README e PLAYBOOK.md) e me explique em linguagem simples o que o kit faz e o que não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe numa pasta minha, rode os testes e os exemplos, e depois faça a busca só na pasta que eu indicar. Não apague nada.
 
 ## Quanto custa
 
@@ -48,7 +48,7 @@ No que a Anthropic publicou sobre o Model 8 e a própria frota de agentes, e na 
 Python 3, só biblioteca padrão. Sem rede e sem chave de API. Testado em Linux. No Windows, o comando costuma ser `python` ou `py` no lugar de `python3` (não testado).
 
 ```bash
-git clone https://github.com/inematds/model8
+git clone https://github.com/linnoff88-dev/arckhe-model8
 cd model8
 python3 -m unittest discover -s tests
 python3 kit/freio.py regra kit/exemplo/regras.csv kit/exemplo/pedidos.csv
@@ -86,4 +86,4 @@ Os testes cobrem: as três respostas da regra, aprovação que não abre `nunca`
 
 ## Licença
 
-MIT. Grátis no [inema.club](https://inema.club).
+MIT. Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-model8).

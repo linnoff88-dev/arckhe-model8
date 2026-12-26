@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Freno para agentes](guia/assets/banner-es.jpg)](https://inematds.github.io/model8/guia/es/)
+[![Freno para agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-model8/guia/es/)
 
 ## Qué es
 
@@ -10,11 +10,11 @@ Durante 14 días, Anthropic le prohibió a su propio modelo nuevo, Model 8, ayud
 
 ## Guía de uso
 
-**https://inematds.github.io/model8/guia/es/**
+**https://linnoff88-dev.github.io/arckhe-model8/guia/es/**
 
 ## Pídeselo a tu IA
 
-> Lee el repositorio https://github.com/inematds/model8 (README y PLAYBOOK.md) y explícame en lenguaje sencillo qué hace el kit y qué no hace. No instales ni cambies nada antes de que te diga que sí. Cuando te diga que sí: descárgalo en una carpeta mía, ejecuta las pruebas y los ejemplos, y después haz la búsqueda solo en la carpeta que yo te indique. No borres nada.
+> Lee el repositorio https://github.com/linnoff88-dev/arckhe-model8 (README y PLAYBOOK.md) y explícame en lenguaje sencillo qué hace el kit y qué no hace. No instales ni cambies nada antes de que te diga que sí. Cuando te diga que sí: descárgalo en una carpeta mía, ejecuta las pruebas y los ejemplos, y después haz la búsqueda solo en la carpeta que yo te indique. No borres nada.
 
 ## Cuánto cuesta
 
@@ -48,7 +48,7 @@ En lo que Anthropic publicó sobre Model 8 y su propia flota de agentes, y en la
 Python 3, solo biblioteca estándar. Sin red y sin clave de API. Probado en Linux. En Windows, el comando suele ser `python` o `py` en lugar de `python3` (no probado).
 
 ```bash
-git clone https://github.com/inematds/model8
+git clone https://github.com/linnoff88-dev/arckhe-model8
 cd model8
 python3 -m unittest discover -s tests
 python3 kit/freio.py regra kit/exemplo/regras.csv kit/exemplo/pedidos.csv
@@ -86,4 +86,4 @@ Las pruebas cubren: las tres respuestas de la regla, una aprobación que no desb
 
 ## Licencia
 
-MIT. Gratis en [inema.club](https://inema.club).
+MIT. Gratis en [arckhe](https://arckhe).
